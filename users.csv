@@ -1,2 +1,4 @@
 id,name,email,password,role,securityQuestionId,securityAnswer
 1,Admin,admin@diu.edu.bd,pbkdf2_sha256$600000$8f67180b88399165931cc690008ef04b$f327b2754abc3867b2104a23f64195cdcdde8e4d9d6473ba9e270e46c4a7fc8a,Admin,0,-
+2,Nahidur,253-35-729@diu.edu.bd,pbkdf2_sha256$600000$b4ff6282aba36001430a0af40d5f64d3$51c066bcbdf5524abe2ce4a8eded407536d46dedbab72bc4caa390cb3f75a953,Student,3,jamalpur
+3,Nahidur,nahidur@diu.edu.bd,pbkdf2_sha256$600000$e209b4df13af2deb73e9dab680caa7a2$cd28c5cb3360f831be491895f4ac203f2cb3b78c46f98b8b2147577a1a183db9,Teacher,6,rashed

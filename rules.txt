@@ -1,0 +1,6 @@
+studentLimit=3
+teacherLimit=5
+studentDays=14
+teacherDays=30
+finePerDay=5.00
+lowStockThreshold=10

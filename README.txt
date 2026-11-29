@@ -4,8 +4,8 @@ Source
 - main.c
 
 Compile
-Windows (MinGW): gcc main.c -std=c11 -o library.exe -lbcrypt
-Linux/macOS (OpenSSL): gcc main.c -std=c11 -o library -lcrypto
+Windows (MinGW): gcc -std=c11 -Wall -Wextra main.c -lbcrypt -o library.exe
+Linux/macOS (OpenSSL): gcc -std=c11 -Wall -Wextra main.c -lcrypto -o library
 
 Run
 Windows: library.exe
@@ -31,7 +31,28 @@ Password recovery
 Data files
 - users.csv
 - books.txt
+- loans.txt
+- transactions.txt
+- rules.txt
+- reservations.txt
+- recommendations.txt
+- audit.txt
+- library_report.txt
+- library_report.csv
+- users.backup.csv
+- books.backup.txt
+- loans.backup.txt
+- transactions.backup.txt
 - Account data is stored as CSV in users.csv.
+ - Newly registered Students, Teachers, and Librarians are written immediately to users.csv.
+ - Active and returned loans are stored in loans.txt.
+ - Issue and return actions are appended to transactions.txt.
+ - Borrowing limits, loan periods, and fine rules are stored in rules.txt.
+ - Reservations are stored in reservations.txt.
+ - Teacher purchase recommendations are stored in recommendations.txt.
+ - Add/update/delete/issue/return/reserve/renew actions are appended to audit.txt.
+ - Reports can be exported as library_report.txt or library_report.csv.
+ - Admin can create and restore the backup files listed above.
 
 Security note
 - Passwords are stored as salted PBKDF2-HMAC-SHA-256 hashes in users.csv, not encrypted.
